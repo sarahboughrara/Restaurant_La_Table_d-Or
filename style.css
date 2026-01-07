@@ -102,6 +102,12 @@ section {
   position: relative;
 }
 
+.section-title {
+  color: #d4af37;
+  margin-bottom: 16px;
+  font-size: 30px;
+}
+
 /* HERO SECTION */
 .hero {
   height: 100vh;
@@ -136,12 +142,6 @@ section {
 .hero-description {
   font-size: 20px;
   margin-bottom: 30px;
-}
-
-.section-title {
-  color: #d4af37;
-  margin-bottom: 16px;
-  font-size: 30px;
 }
 
 /* ABOUT SECTION */
