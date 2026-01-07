@@ -14,7 +14,7 @@
     <header class="nav">
         <div class="nav-container">
             <div class="logo">✨ LA TABLE D'OR</div>
-            <button class="menu-toggle" aria-label="Menu">☰</button>
+            <button class="menu-toggle" aria-label="Menu" onclick="toggleMenu()">☰</button>
             <nav id="mainNav">
                 <ul>
                     <li><a href="#accueil" >Accueil</a></li>
@@ -351,5 +351,14 @@
         </div>
     </footer>
 
+
+
+
+       <script> 
+        function toggleMenu() { 
+            const mainNav = document.getElementById('mainNav'); 
+            mainNav.classList.toggle('active'); 
+        } 
+    </script> 
 </body>
 </html>
